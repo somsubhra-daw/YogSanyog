@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf6f0" />
+  <meta name="description" content="YogSanyog — Embodied yoga practice, classical Hatha & Pranayama lineage, and mindful movement." />
+  <title>YogSanyog | Embodied Yoga &amp; Mindful Practice</title>
+  <link rel="icon" type="image/png" href="Yog%20Sanyog.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="loader-lock">
+  <!-- Full-Screen Mindful Loading Overlay (Initial Load & External Navigation) -->
+  <div id="page-loader" class="page-loader is-active" role="status" aria-live="polite" aria-hidden="false">
+    <div class="loader-card">
+      <div class="loader-emblem">
+        <span class="loader-ring" aria-hidden="true"></span>
+        <img src="Yog%20Sanyog.png" alt="Yog Sanyog" class="loader-logo" />
+      </div>
+      <p id="loader-message" class="loader-message">Inhale stillness, exhale distraction…</p>
+      <p id="loader-subtext" class="loader-subtext">Preparing your experience</p>
+      <div class="loader-bar" aria-hidden="true">
+        <span class="loader-bar-fill"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll-Driven Top Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Pure CSS Theme & Navigation Controls -->
+  <input type="checkbox" id="theme-toggle" class="sr-only state-input" aria-label="Toggle evening sanctuary theme" />
+  <input type="checkbox" id="nav-toggle" class="sr-only state-input" aria-label="Toggle navigation menu" />
+
+  <div class="page-shell">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Ambient Background Aura -->
+    <div class="ambient-canvas" aria-hidden="true">
+      <div class="aura aura-sage"></div>
+      <div class="aura aura-terracotta"></div>
+      <div class="aura aura-gold"></div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navigation Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="YogSanyog Home">
+          <img src="Yog%20Sanyog.png" alt="Yog Sanyog" class="brand-wordmark-img" />
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li>
+              <a href="https://yogsanyog.byethost3.com/cart/" class="nav-pill-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="21" r="1" />
+                  <circle cx="20" cy="21" r="1" />
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                </svg>
+                <span>Cart</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://yogsanyog.byethost3.com/" class="nav-pill-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="9" rx="1.5" />
+                  <rect x="14" y="3" width="7" height="5" rx="1.5" />
+                  <rect x="14" y="12" width="7" height="9" rx="1.5" />
+                  <rect x="3" y="16" width="7" height="5" rx="1.5" />
+                </svg>
+                <span>Dashboard</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://yogsanyog.byethost3.com/shop/" class="nav-pill-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+                <span>Courses</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <label for="theme-toggle" class="theme-switch" title="Switch between Morning Light and Sandhya Evening theme">
+            <span class="theme-icon sun" aria-hidden="true">☀</span>
+            <span class="theme-track"><span class="theme-thumb"></span></span>
+            <span class="theme-icon moon" aria-hidden="true">☾</span>
+            <span class="sr-only">Toggle theme</span>
+          </label>
+
+          <!-- Top My Dashboard Button -->
+          <a
+            href="https://yogsanyog.byethost3.com/dashboard/"
+            class="user-dashboard-btn"
+            aria-label="Open My Dashboard on YogSanyog"
+          >
+            <span class="user-avatar-ring" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+              <span class="status-pulse"></span>
+            </span>
+            <span class="btn-label">My Dashboard</span>
+            <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M5 15L15 5M15 5H8M15 5V12" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+
+          <label for="nav-toggle" class="hamburger-btn" aria-label="Open mobile menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" aria-label="Mobile Navigation">
+        <nav class="mobile-nav">
+          <a href="https://yogsanyog.byethost3.com/cart/" class="nav-pill-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+            </svg>
+            <span>Cart</span>
+          </a>
+          <a href="https://yogsanyog.byethost3.com/" class="nav-pill-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="9" rx="1.5" />
+              <rect x="14" y="3" width="7" height="5" rx="1.5" />
+              <rect x="14" y="12" width="7" height="9" rx="1.5" />
+              <rect x="3" y="16" width="7" height="5" rx="1.5" />
+            </svg>
+            <span>Dashboard</span>
+          </a>
+          <a href="https://yogsanyog.byethost3.com/shop/" class="nav-pill-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <span>Courses</span>
+          </a>
+          <a href="https://yogsanyog.byethost3.com/dashboard/" class="user-dashboard-btn mobile-user-btn">
+            <span class="user-avatar-ring" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </span>
+            <span>My Dashboard</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- HERO SECTION -->
+      <section id="top" class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              Master Yoga Through
+              <em>Embodied Science</em>
+              &amp; Living Tradition
+            </h1>
+
+            <p class="hero-subtitle">
+              A calm learning sanctuary combining classical Hatha &amp; Pranayama lineage with mindful biomechanics, breath awareness, and guided daily practice inside one unified platform.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="https://yogsanyog.byethost3.com/shop/" class="btn btn-primary">
+                <span>Explore Courses</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M4 10h12m0 0l-4.5-4.5M16 10l-4.5 4.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="https://yogsanyog.byethost3.com/dashboard/" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="9" rx="1.5" />
+                  <rect x="14" y="3" width="7" height="5" rx="1.5" />
+                  <rect x="14" y="12" width="7" height="9" rx="1.5" />
+                  <rect x="3" y="16" width="7" height="5" rx="1.5" />
+                </svg>
+                <span>My Dashboard</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="arch-frame">
+              <img
+                src="assets/hero-sanctuary.jpg"
+                alt="Sunlit architectural yoga studio with a practitioner seated in calm meditation on a cork mat"
+                class="hero-image"
+                width="900"
+                height="1100"
+              />
+              <div class="arch-scrim" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DISCIPLINE MARQUEE STRIP -->
+      <section class="marquee-band" aria-label="Core Yoga Disciplines">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Hatha Alignment</span>
+            <span class="sep" aria-hidden="true">✦</span>
+            <span>Vinyasa Krama</span>
+            <span class="sep" aria-hidden="true">✦</span>
+            <span>Pranayama &amp; HRV Science</span>
+            <span class="sep" aria-hidden="true">✦</span>
+            <span>Patanjali Yoga Sutras</span>
+            <span class="sep" aria-hidden="true">✦</span>
+            <span>Functional Biomechanics</span>
+            <span class="sep" aria-hidden="true">✦</span>
+            <span>Ayurvedic Chronobiology</span>
+            <span class="sep" aria-hidden="true">✦</span>
+            <span>Yoga Nidra &amp; Restorative</span>
+            <span class="sep" aria-hidden="true">✦</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Hatha Alignment</span>
+            <span class="sep">✦</span>
+            <span>Vinyasa Krama</span>
+            <span class="sep">✦</span>
+            <span>Pranayama &amp; HRV Science</span>
+            <span class="sep">✦</span>
+            <span>Patanjali Yoga Sutras</span>
+            <span class="sep">✦</span>
+            <span>Functional Biomechanics</span>
+            <span class="sep">✦</span>
+            <span>Ayurvedic Chronobiology</span>
+            <span class="sep">✦</span>
+            <span>Yoga Nidra &amp; Restorative</span>
+            <span class="sep">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- VERIFIED GOOGLE REVIEWS -->
+      <section id="reviews" class="section reviews-section" aria-label="Google Student Reviews">
+        <div class="container">
+          <div class="section-header split-header">
+            <div>
+              <p class="section-kicker">Google Reviews</p>
+              <h2 class="section-title">What Students Say About Yog Sanyog</h2>
+            </div>
+            <div class="google-summary-pill">
+              <span class="g-badge" aria-hidden="true">G</span>
+              <div>
+                <strong>4.8 ★ Rating</strong>
+                <span>Verified Google Reviews</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card">
+              <header class="review-head">
+                <div class="reviewer-info">
+                  <span class="reviewer-avatar" aria-hidden="true">SB</span>
+                  <div>
+                    <h3>Sayani Banerjee</h3>
+                    <span>3 reviews · 1 photo</span>
+                  </div>
+                </div>
+                <span class="review-source" aria-label="Google Review">Google</span>
+              </header>
+              <div class="review-rating-row">
+                <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-time">3 years ago</span>
+              </div>
+              <blockquote class="review-quote">
+                “Yog sanyog is tha best place for wait loss.. The atmosphere is also very comfortable for all students..”
+              </blockquote>
+            </article>
+
+            <article class="review-card">
+              <header class="review-head">
+                <div class="reviewer-info">
+                  <span class="reviewer-avatar sage" aria-hidden="true">SD</span>
+                  <div>
+                    <h3>Somsubhra Daw</h3>
+                    <span>2 reviews · 8 photos</span>
+                  </div>
+                </div>
+                <span class="review-source" aria-label="Google Review">Google</span>
+              </header>
+              <div class="review-rating-row">
+                <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-time">4 years ago</span>
+              </div>
+              <blockquote class="review-quote">
+                “Best institute for weight lose.”
+              </blockquote>
+            </article>
+
+            <article class="review-card">
+              <header class="review-head">
+                <div class="reviewer-info">
+                  <span class="reviewer-avatar gold" aria-hidden="true">KK</span>
+                  <div>
+                    <h3>Kunal Karmakar</h3>
+                    <span>1 review · 6 photos</span>
+                  </div>
+                </div>
+                <span class="review-source" aria-label="Google Review">Google</span>
+              </header>
+              <div class="review-rating-row">
+                <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-time">3 years ago</span>
+              </div>
+              <blockquote class="review-quote">
+                “Highly recommended”
+              </blockquote>
+            </article>
+
+            <article class="review-card">
+              <header class="review-head">
+                <div class="reviewer-info">
+                  <span class="reviewer-avatar" aria-hidden="true">SD</span>
+                  <div>
+                    <h3>Sanchita Das</h3>
+                    <span>Google Reviewer</span>
+                  </div>
+                </div>
+                <span class="review-source" aria-label="Google Review">Google</span>
+              </header>
+              <div class="review-rating-row">
+                <span class="stars" aria-label="4 out of 5 stars">★★★★<span class="star-dim">★</span></span>
+                <span class="review-time">a year ago</span>
+              </div>
+              <p class="review-rating-note">Rated 4 out of 5 stars on Google Maps.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- GOOGLE MAP LOCATION SECTION -->
+      <section id="location" class="section location-section" aria-label="Yog Sanyog Location Map">
+        <div class="container">
+          <div class="location-panel">
+            <div class="location-copy">
+              <p class="section-kicker">Find Us</p>
+              <h2 class="section-title">Visit Yog Sanyog</h2>
+              <p class="section-lead">
+                Explore directions, reviews, and studio location directly on Google Maps.
+              </p>
+              <div class="location-badge">
+                <span class="dot-live" aria-hidden="true"></span>
+                <span>Yog Sanyog · Verified on Google Maps</span>
+              </div>
+            </div>
+
+            <div class="map-frame">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.0907279996386!2d87.8391772!3d23.239785299999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f83761677a2e31%3A0x3e23d5f56fb3cdba!2sYog%20Sanyog!5e0!3m2!1sen!2sin!4v1797173314051!5m2!1sen!2sin"
+                width="600"
+                height="450"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                title="Yog Sanyog location on Google Maps"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIRECT CALL & WHATSAPP CONNECT SECTION -->
+      <section id="contact" class="section contact-section" aria-label="Direct Call and WhatsApp Support">
+        <div class="container">
+          <div class="contact-panel">
+            <div class="contact-copy">
+              <p class="section-kicker">Direct Guidance</p>
+              <h2 class="section-title">Speak With YogSanyog Instantly</h2>
+              <p class="section-lead">
+                Have questions about joining a course, daily timings, or getting started? Reach us directly with one tap via phone call or WhatsApp.
+              </p>
+            </div>
+
+            <div class="contact-actions">
+              <a href="tel:+918101321003" class="big-contact-btn big-call-btn" aria-label="Call YogSanyog directly at +91 8101321003">
+                <span class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <span class="contact-btn-text">
+                  <small>Direct Phone Call</small>
+                  <strong>Call +91 8101321003</strong>
+                </span>
+              </a>
+
+              <a href="https://wa.me/918101321003" class="big-contact-btn big-whatsapp-btn" aria-label="Chat on WhatsApp with +91 8101321003">
+                <span class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.31-1.65a11.85 11.85 0 0 0 5.75 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.28c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.9 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+                  </svg>
+                </span>
+                <span class="contact-btn-text">
+                  <small>Instant Messaging</small>
+                  <strong>WhatsApp +91 8101321003</strong>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- MINIMAL COPYRIGHT FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-minimal">
+        <p>© 2026 YogSanyog</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="loader.js" defer></script>
+</body>
+</html>
